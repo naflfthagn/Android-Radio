@@ -1,0 +1,13 @@
+{
+  "name": "mineradio-mobile-backend",
+  "version": "0.1.0",
+  "description": "Self-hosted NeteaseCloudMusicApi proxy for Mineradio Mobile (Android Native)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "NeteaseCloudMusicApi": "^4.32.0",
+    "express": "^4.21.2"
+  }
+}
